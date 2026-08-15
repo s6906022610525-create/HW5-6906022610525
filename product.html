@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA - Products</title>
+    <link rel="stylesheet" href="css/gridstyle.css">
+</head>
+<body>  
+    <div class="wrapper">
+        <div class="grid-container">
+            <header class="item-header">
+                <img src="images/header.jpg" alt="AURA Header" class="full-img">
+            </header>
+            
+            <nav class="item-nav">
+                <a href="index.html">Home</a>
+                <a href="product.html">Products</a>
+            </nav>
+            
+            <main class="item-main">
+                <div class="card">
+                    <h2>Our Catalog</h2>
+                    <p>Browse products and details below.</p>
+                    <img src="images/product1.jpg" alt="Product 1" class="card img">
+                </div>
+                <div class="card">
+                    <h2>Product Name</h2>
+                    <p>Short description, price, and actions (add to cart, view details).</p>
+                    <img src="images/product2.jpg" alt="Product 2" class="card img">
+                </div>
+            </main>
+            
+            <aside class="item-sidebar">
+                <h3>สมัครสมาชิก</h3>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label>ชื่อ</label>
+                        <input type="text" placeholder="ชื่อจริง">
+                    </div>
+                    <div class="form-group">
+                        <label>นามสกุล</label>
+                        <input type="text" placeholder="นามสกุล">
+                    </div>
+                    <div class="form-group">
+                        <label>อีเมล</label>
+                        <input type="email" placeholder="example@domain.com">
+                    </div>
+                    <div class="form-group">
+                        <label>รหัสผ่าน</label>
+                        <input type="password" placeholder="อย่างน้อย 8 ตัวอักษร">
+                    </div>
+                    <div class="form-group">
+                        <label>ยืนยันรหัสผ่าน</label>
+                        <input type="password" placeholder="ยืนยันรหัสผ่าน">
+                    </div>
+                    <div class="form-group">
+                        <label>เบอร์โทรศัพท์</label>
+                        <input type="text" placeholder="083-xxx-xxxx">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>เพศ</label>
+                        <div class="radio-group">
+                            <input type="radio" name="gender" id="male"> <label for="male">ชาย</label><br>
+                            <input type="radio" name="gender" id="female"> <label for="female">หญิง</label><br>
+                            <input type="radio" name="gender" id="other"> <label for="other">ไม่ระบุ</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="news"> <label for="news">รับข่าวสาร</label>
+                        <input type="checkbox" id="promo"> <label for="promo">โปรโมชั่น</label>
+                        <input type="checkbox" id="event"> <label for="event">กิจกรรม</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>ประเภทสมาชิก</label>
+                        <select name="member_type">
+                            <option value="normal">Normal</option>
+                            <option value="premium">Premium</option>
+                            <option value="vip">VIP</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="terms"> <label for="terms">ยอมรับข้อกำหนดและเงื่อนไข</label>
+                    </div>
+                    
+                    <button type="button" class="submit-btn">สมัครสมาชิก</button>
+                    <p class="privacy-note">เราจะเก็บข้อมูลของคุณเป็นความลับ</p>
+                </form>
+            </aside>
+            
+            <footer class="item-footer">
+                <img src="images/footer.jpg" alt="AURA Footer" class="full-img">
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
